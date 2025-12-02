@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs / runs / results
+logs/
+runs/
+results/
+
+# Conda / venv folders (if any end up here in future)
+molemcl_env/
+venv/
+.env/
+
+# Model/checkpoint files (adjust extensions as needed)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.tar
+*.tar.gz
+
+# Big temp data (if you generate any)
+*.npy
+*.npz
+*.pkl
